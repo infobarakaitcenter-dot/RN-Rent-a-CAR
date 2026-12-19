@@ -1,0 +1,6 @@
+{
+  "name": "RN Rent a Car",
+  "description": "Modern car rental service featuring hybrid, compact, sedan, and family vehicles including Toyota Prius, Toyota Aqua, Honda Fit, Corolla Axio, and Noah MPV with transparent rates and flexible pickup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
